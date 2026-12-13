@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+# The folder name in extensions/user_default/ must match this id.
+id = "ta_toolkit"
+version = "0.1.0"
+name = "TA Toolkit"
+tagline = "Technical-artist workspaces, engine presets and batch export"
+maintainer = "Chris"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+category = "Interface"
+
+# Extensions must declare what they touch outside Blender.
+[permissions]
+files = "Writes FBX export presets, exported meshes and a cached factory layout template"

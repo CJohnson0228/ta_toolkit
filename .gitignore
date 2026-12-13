@@ -1,0 +1,6 @@
+.venv/
+.idea/
+.blendcharm/
+__pycache__/
+*.blend1
+*.blend2
